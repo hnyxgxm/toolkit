@@ -90,6 +90,7 @@ export default function RootLayout({
         <footer className="relative z-10 border-t border-white/[0.06]">
           <div className="w-full px-4 sm:px-6 lg:px-10 2xl:px-64 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-600 font-mono">
             <span>© 2026 toolkit · 全部本地运算，数据不上传</span>
+            <a href="/toolkit/LICENSE" className="hover:text-neutral-400 transition-colors">Licensed under MITNC-1.1</a>
             <span className="flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
               all systems operational
