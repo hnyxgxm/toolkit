@@ -31,4 +31,4 @@ npm run lint
 
 ## 许可
 
-仓库内没有 LICENSE 文件，即 **保留所有权利**。
+本仓库以 [MIT + No Capture License (MITNC-1.1)](LICENSE) 许可发布。
